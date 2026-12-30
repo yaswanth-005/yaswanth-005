@@ -9,8 +9,8 @@
     </td>
     <td>
       <h2>Hi, I'm Balaga Yaswanth 👋</h2>
-      <p><strong>Software Developer · Data Analytics Enthusiast · Exploring AI &amp; Cloud Technologies</strong></p>
-      <p>Computer Science &amp; Engineering graduate building practical projects across software development, data analytics, and AI.</p>
+      <p><strong>Software Developer · Data Analytics Enthusiast </strong></p>
+      <p>Computer Science &amp; Engineering graduate building practical projects across software development, data analytics </p>
       <p><a href="https://www.linkedin.com/in/balagayaswanth/">LinkedIn</a> · <a href="https://github.com/yaswanth-005">GitHub</a></p>
     </td>
   </tr>
