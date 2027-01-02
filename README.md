@@ -154,7 +154,7 @@ I adapted SecurePass into a browser demo with **2 passwordless sign-in methods**
 <p align="center">
   <a href="https://www.linkedin.com/in/balagayaswanth/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://balaga-yaswanth-0630ly.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-C53112?style=flat-square&amp;logo=netlify&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:balagachandu8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=balagachandu8%40gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
 <hr />
