@@ -76,7 +76,7 @@ Built a mobile ordering website for a local food shop in Narasannapeta. Customer
 
 `HTML` `CSS` `JavaScript` `Geolocation API` `WhatsApp` `Netlify`
 
-🚀 [Live website](https://famous-parfait-c90e0a.netlify.app/)
+💻 [Source code](https://github.com/yaswanth-005/BSK-Food-Ordering-System) · 🚀 [Live website](https://famous-parfait-c90e0a.netlify.app/)
 
 ### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net)
 
