@@ -11,7 +11,7 @@
       <h2>Hi, I'm Balaga Yaswanth 👋</h2>
       <p><strong>Software Developer · Data Analytics Enthusiast </strong></p>
       <p>I focus on software engineering, building web applications with Python, JavaScript and SQL. My data analysis skills help me evaluate results and decide what to improve next.</p>
-      <p><a href="https://balaga-yaswanth-0630ly.netlify.app/">🌐 Portfolio</a> · <a href="https://www.linkedin.com/in/balagayaswanth/">LinkedIn</a> · <a href="https://github.com/yaswanth-005">GitHub</a></p>
+      <p><a href="https://www.linkedin.com/in/balagayaswanth/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="https://balaga-yaswanth-0630ly.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-C53112?style=flat-square&amp;logo=netlify&amp;logoColor=white" alt="Portfolio" /></a></p>
     </td>
   </tr>
 </table>
@@ -152,9 +152,8 @@ I adapted SecurePass into a browser demo with **2 passwordless sign-in methods**
 ## `~/connect` — Find me online
 
 <p align="center">
-  <a href="https://balaga-yaswanth-0630ly.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-C53112?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/yaswanth-005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/balagayaswanth/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/balagayaswanth/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://balaga-yaswanth-0630ly.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-C53112?style=flat-square&amp;logo=netlify&amp;logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <hr />
