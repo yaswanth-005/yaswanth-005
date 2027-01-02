@@ -10,7 +10,7 @@
     <td>
       <h2>Hi, I'm Balaga Yaswanth 👋</h2>
       <p><strong>Software Developer · Data Analytics Enthusiast </strong></p>
-      <p>Computer Science &amp; Engineering graduate interested in web development, data analytics and applied AI.</p>
+      <p>I focus on software engineering, building web applications with Python, JavaScript and SQL. My data analysis skills help me evaluate results and decide what to improve next.</p>
       <p><a href="https://www.linkedin.com/in/balagayaswanth/">LinkedIn</a> · <a href="https://github.com/yaswanth-005">GitHub</a></p>
     </td>
   </tr>
@@ -27,20 +27,20 @@ name: Balaga Yaswanth
 education: Computer Science & Engineering Graduate
 interests:
   - Software Development
-  - Artificial Intelligence
   - Data Analytics
 currently_exploring:
-  - AI and machine learning projects
-  - Building practical software
-goal: Keep learning and build useful solutions through technology
+  - Building REST APIs with Flask and testing them with Postman
+  - Analyzing MySQL data and building dashboards in Power BI
+goal: Build reliable software that solves everyday problems and use data to guide improvements
 ```
 
-## `~/stack` — What I build with
+## `~/skills` — Skills
 
 <h3 align="center">Languages</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript" />
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
 </p>
 
 <h3 align="center">Web Development</h3>
@@ -48,6 +48,8 @@ goal: Keep learning and build useful solutions through technology
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/REST%20APIs-176B87?style=flat-square&amp;logo=openapiinitiative&amp;logoColor=white" alt="REST APIs" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
 </p>
 
 <h3 align="center">AI, Machine Learning &amp; Image Processing</h3>
@@ -65,25 +67,31 @@ goal: Keep learning and build useful solutions through technology
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter Notebook" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code" />
+<img src="https://img.shields.io/badge/Figma-A259FF?style=flat-square&amp;logo=figma&amp;logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=111111" alt="Linux" />
+<img src="https://img.shields.io/badge/Postman-E64A19?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=111111" alt="Power BI" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel" />
 </p>
 
 ## `~/projects` — Things I've built
 
-I like building interfaces that make the next step clear, whether someone is reviewing a food order, inspecting a segmentation mask or checking a login result.
+My projects range from a QR ordering site for a local shop to two academic applications where users can inspect a segmentation mask or review a biometric match.
 
 ---
 
 ### 🥙 [BSK Pani Poori — QR Menu & WhatsApp Ordering](https://famous-parfait-c90e0a.netlify.app/)
 
-Built a mobile ordering website for a local food shop in Narasannapeta. Customers scan a QR code, select dishes and review the total with delivery charges. The site prepares a WhatsApp order with a typed address or an optional map pin.
+I built a mobile ordering website for BSK Pani Poori in Narasannapeta. Customers scan a QR code, choose dishes and send the shop an itemized WhatsApp order.
 
-**✨ Key features**
+**✨ What I built**
 
-- A seven-dish menu with quantity controls and a two-portion minimum.
-- A delivery form that accepts a typed address when location access is unavailable.
-- A local checkout preview for testing without contacting the shop.
+- Created a menu with **7 dishes** priced from **₹20 to ₹40**.
+- Added a **2-portion minimum** and a flat **₹10 delivery fee** per order.
+- Gave customers **2 ways** to share their address, by typing it or dropping a map pin.
 
-**📱 Try it** · Add one Normal and one Masala Pani Poori. The cart shows ₹50 for the food and ₹10 for delivery. Stop at the cart on the live site, which serves real customers.
+**📱 Checkout example** · One normal and one masala pani poori total **₹60** with delivery. The local preview lets visitors test checkout without contacting the shop.
 
 [View the mobile layout](https://github.com/yaswanth-005/BSK-Food-Ordering-System/blob/main/docs/mobile.jpg) · [See the cart](https://github.com/yaswanth-005/BSK-Food-Ordering-System/blob/main/docs/cart.jpg)
 
@@ -95,7 +103,15 @@ Built a mobile ordering website for a local food shop in Narasannapeta. Customer
 
 ### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net)
 
-An educational image-segmentation project using a U-Net model, with a Flask web app for uploading lung images and viewing segmentation results. It is for educational and research purposes, not medical diagnosis.
+I trained a U-Net model to segment lung images and connected it to a Flask app where users can upload an image and inspect the predicted mask.
+
+**📊 Model results**
+
+- Trained the model for **20 epochs** using TensorFlow and Keras.
+- Achieved a Dice score of **81.1% on training data** and **77.8% on validation data**.
+- Recorded **68.3% training IoU** and **63.8% validation IoU**.
+
+**🔬 Evaluation** · Both metrics measure overlap with the reference mask. This educational demo is unsuitable for medical diagnosis.
 
 `Python` `TensorFlow` `Keras` `U-Net` `OpenCV` `Flask`
 
@@ -105,15 +121,15 @@ An educational image-segmentation project using a U-Net model, with a Flask web 
 
 ### 🔐 [SecurePass — Passwordless Biometric Authentication](https://github.com/yaswanth-005/Passwordless-Auth-System)
 
-This academic project explores how a face or voice sample becomes a login decision. The browser demo runs in one tab. The local version uses Flask and SQLite to explore persistence and reporting.
+I adapted SecurePass into a browser demo with **2 passwordless sign-in methods**, face and voice. The local Flask edition uses SQLite to store user records and login history.
 
-**✨ Key features**
+**✨ What I worked on**
 
-- Face descriptors and voice features for comparing two samples.
-- A dashboard for reviewing login attempts and managing test profiles.
-- PDF and Excel exports for inspecting results outside the app.
+- Compared face samples using **128-value descriptors**.
+- Analyzed **5 seconds** of audio across **24 frequency bands** for voice matching.
+- Added login history and **2 report formats**, PDF and Excel, to the dashboard.
 
-**🔍 Try it** · Register a test alias with your own sample, repeat the login and review the dashboard. Select **Clear session** when finished. This prototype lacks liveness detection.
+**🔍 Demo scope** · The browser keeps test profiles in the current tab. This academic prototype has no liveness detection.
 
 `Python` `Flask` `OpenCV` `Librosa` `SQLite` `JavaScript`
 
@@ -122,20 +138,11 @@ This academic project explores how a face or voice sample becomes a login decisi
 
 ---
 
-## `~/skills` — 💡 Skills demonstrated
-
-| Area | How I apply it |
-| --- | --- |
-| Frontend development | Build mobile layouts, validate delivery details and calculate cart totals. |
-| Python and Flask | Connect web forms to image processing and local data storage. |
-| Applied AI | Work with segmentation masks, face descriptors and audio features. |
-| Reporting | Turn login records into dashboard summaries and downloadable reports. |
-
 ## `~/stats` — GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yaswanth-005&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats for yaswanth-005" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaswanth-005&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yaswanth-005&amp;theme=tokyonight" alt="GitHub stats for yaswanth-005" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yaswanth-005&amp;theme=tokyonight" alt="Top languages by repository" />
 </div>
 
 <div align="center">
