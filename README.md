@@ -70,6 +70,14 @@ goal: Keep learning and build useful solutions through technology
 
 ## `~/projects` — Things I've built
 
+### 🥙 [BSK Pani Poori — QR Menu & WhatsApp Ordering](https://famous-parfait-c90e0a.netlify.app/)
+
+Built a mobile ordering website for a local food shop in Narasannapeta. Customers scan a QR code, select dishes and review the total with delivery charges. The site prepares a WhatsApp order with a typed address or an optional map pin.
+
+`HTML` `CSS` `JavaScript` `Geolocation API` `WhatsApp` `Netlify`
+
+🚀 [Live website](https://famous-parfait-c90e0a.netlify.app/)
+
 ### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net)
 
 An educational image-segmentation project using a U-Net model, with a Flask web app for uploading lung images and viewing segmentation results. It is for educational and research purposes, not medical diagnosis.
