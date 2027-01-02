@@ -10,7 +10,7 @@
     <td>
       <h2>Hi, I'm Balaga Yaswanth 👋</h2>
       <p><strong>Software Developer · Data Analytics Enthusiast </strong></p>
-      <p>Computer Science &amp; Engineering graduate building practical projects across software development, data analytics </p>
+      <p>Computer Science &amp; Engineering graduate interested in web development, data analytics and applied AI.</p>
       <p><a href="https://www.linkedin.com/in/balagayaswanth/">LinkedIn</a> · <a href="https://github.com/yaswanth-005">GitHub</a></p>
     </td>
   </tr>
@@ -27,7 +27,6 @@ name: Balaga Yaswanth
 education: Computer Science & Engineering Graduate
 interests:
   - Software Development
-  - Software Engineer
   - Artificial Intelligence
   - Data Analytics
 currently_exploring:
@@ -70,13 +69,29 @@ goal: Keep learning and build useful solutions through technology
 
 ## `~/projects` — Things I've built
 
+I like building interfaces that make the next step clear, whether someone is reviewing a food order, inspecting a segmentation mask or checking a login result.
+
+---
+
 ### 🥙 [BSK Pani Poori — QR Menu & WhatsApp Ordering](https://famous-parfait-c90e0a.netlify.app/)
 
 Built a mobile ordering website for a local food shop in Narasannapeta. Customers scan a QR code, select dishes and review the total with delivery charges. The site prepares a WhatsApp order with a typed address or an optional map pin.
 
+**✨ Key features**
+
+- A seven-dish menu with quantity controls and a two-portion minimum.
+- A delivery form that accepts a typed address when location access is unavailable.
+- A local checkout preview for testing without contacting the shop.
+
+**📱 Try it** · Add one Normal and one Masala Pani Poori. The cart shows ₹50 for the food and ₹10 for delivery. Stop at the cart on the live site, which serves real customers.
+
+[View the mobile layout](https://github.com/yaswanth-005/BSK-Food-Ordering-System/blob/main/docs/mobile.jpg) · [See the cart](https://github.com/yaswanth-005/BSK-Food-Ordering-System/blob/main/docs/cart.jpg)
+
 `HTML` `CSS` `JavaScript` `Geolocation API` `WhatsApp` `Netlify`
 
 💻 [Source code](https://github.com/yaswanth-005/BSK-Food-Ordering-System) · 🚀 [Live website](https://famous-parfait-c90e0a.netlify.app/)
+
+---
 
 ### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net)
 
@@ -86,14 +101,35 @@ An educational image-segmentation project using a U-Net model, with a Flask web 
 
 💻 [Source code](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net) · 🚀 [Live demo](https://lung-cancer-segmentation-using-deep.onrender.com/)
 
+---
+
 ### 🔐 [SecurePass — Passwordless Biometric Authentication](https://github.com/yaswanth-005/Passwordless-Auth-System)
 
-Try face and voice matching in the browser, review login attempts and export PDF or Excel reports. The local version uses Flask and SQLite.
+This academic project explores how a face or voice sample becomes a login decision. The browser demo runs in one tab. The local version uses Flask and SQLite to explore persistence and reporting.
+
+**✨ Key features**
+
+- Face descriptors and voice features for comparing two samples.
+- A dashboard for reviewing login attempts and managing test profiles.
+- PDF and Excel exports for inspecting results outside the app.
+
+**🔍 Try it** · Register a test alias with your own sample, repeat the login and review the dashboard. Select **Clear session** when finished. This prototype lacks liveness detection.
 
 `Python` `Flask` `OpenCV` `Librosa` `SQLite` `JavaScript`
 
 💻 [Source code](https://github.com/yaswanth-005/Passwordless-Auth-System) · 🚀 [Live demo](https://yaswanth-005.github.io/Passwordless-Auth-System/docs/)
 
+
+---
+
+## `~/skills` — 💡 Skills demonstrated
+
+| Area | How I apply it |
+| --- | --- |
+| Frontend development | Build mobile layouts, validate delivery details and calculate cart totals. |
+| Python and Flask | Connect web forms to image processing and local data storage. |
+| Applied AI | Work with segmentation masks, face descriptors and audio features. |
+| Reporting | Turn login records into dashboard summaries and downloadable reports. |
 
 ## `~/stats` — GitHub activity
 
