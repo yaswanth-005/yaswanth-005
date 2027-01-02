@@ -76,13 +76,13 @@ An educational image-segmentation project using a U-Net model, with a Flask web 
 
 `Python` `TensorFlow` `Keras` `U-Net` `OpenCV` `Flask`
 
-### 🔐 [Passwordless Authentication with Voice Biometrics](https://github.com/yaswanth-005/Passwordless-Biometric-Auth)
+### 🔐 [SecurePass — Passwordless Biometric Authentication](https://github.com/yaswanth-005/Passwordless-Auth-System)
 
-A passwordless login project that uses voice features for authentication, with a Python and Flask backend and a web frontend.
+Try face and voice matching in the browser, review login attempts and export PDF or Excel reports. The local version uses Flask and SQLite.
 
-`Python` `Flask` `Librosa` `NumPy` `HTML` `CSS` `JavaScript`
+`Python` `Flask` `OpenCV` `Librosa` `SQLite` `JavaScript`
 
-💻 [Source code](https://github.com/yaswanth-005/Passwordless-Biometric-Auth) · 🚀 [Live demo](https://passwordless-biometric-auth.vercel.app/)
+💻 [Source code](https://github.com/yaswanth-005/Passwordless-Auth-System) · 🚀 [Live demo](https://yaswanth-005.github.io/Passwordless-Auth-System/docs/)
 
 
 ## `~/stats` — GitHub activity
