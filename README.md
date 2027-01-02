@@ -70,11 +70,13 @@ goal: Keep learning and build useful solutions through technology
 
 ## `~/projects` — Things I've built
 
-### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-Using-Deep-Learning)
+### 🫁 [Lung Cancer Segmentation Using Deep Learning](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net)
 
 An educational image-segmentation project using a U-Net model, with a Flask web app for uploading lung images and viewing segmentation results. It is for educational and research purposes, not medical diagnosis.
 
 `Python` `TensorFlow` `Keras` `U-Net` `OpenCV` `Flask`
+
+💻 [Source code](https://github.com/yaswanth-005/Lung-Cancer-Segmentation-U-Net) · 🚀 [Live demo](https://lung-cancer-segmentation-using-deep.onrender.com/)
 
 ### 🔐 [SecurePass — Passwordless Biometric Authentication](https://github.com/yaswanth-005/Passwordless-Auth-System)
 
