@@ -81,7 +81,7 @@ My projects range from a QR ordering site for a local shop to two academic appli
 
 ---
 
-### 🥙 [BSK Pani Poori — QR Menu & WhatsApp Ordering](https://famous-parfait-c90e0a.netlify.app/)
+### 🥙 [BSK Pani Poori — QR Menu & WhatsApp Ordering](https://github.com/yaswanth-005/BSK-Food-Ordering-System)
 
 I built a mobile ordering website for BSK Pani Poori in Narasannapeta. Customers scan a QR code, choose dishes and send the shop an itemized WhatsApp order.
 
